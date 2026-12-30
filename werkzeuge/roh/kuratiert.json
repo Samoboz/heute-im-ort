@@ -1,0 +1,209 @@
+{
+ "Berlin": {
+  "m": {
+   "anbieter": "BSR",
+   "url": "https://www.bsr.de/abfuhrkalender",
+   "titel": "Abfuhrkalender: Müllabfuhr-Termine Berlin 2026/27 | BSR"
+  },
+  "v": {
+   "anbieter": "Berlin.de",
+   "url": "https://www.berlin.de/events/",
+   "titel": "Events &amp; Festivals 2026 – Berlin.de"
+  }
+ },
+ "Dortmund": {
+  "m": {
+   "anbieter": "EDG Dortmund",
+   "url": "https://www.edg.de/de/entsorgungsdienstleistungen/rein-damit/abfallkalender/abfallkalender.htm",
+   "titel": "Abfallkalender f&#252;r Dortmund"
+  }
+ },
+ "Hamburg": {
+  "m": {
+   "anbieter": "Stadtreinigung Hamburg",
+   "url": "https://www.stadtreinigung.hamburg/abfuhrkalender/",
+   "titel": "Abfuhrkalender | Stadtreinigung Hamburg"
+  }
+ },
+ "Köln": {
+  "m": {
+   "anbieter": "AWB Köln",
+   "url": "https://www.awbkoeln.de/abfuhrkalender/",
+   "titel": "Online-Abfuhrkalender - Hier erfahren Sie alle Abfuhrtermine - AWB Köl"
+  },
+  "b": {
+   "anbieter": "Stadt Köln",
+   "url": "https://www.stadt-koeln.de/leben-in-koeln/verkehr/verkehrskalender/",
+   "titel": "Verkehrskalender - Stadt Köln"
+  }
+ },
+ "München": {
+  "m": {
+   "anbieter": "Abfallwirtschaftsbetrieb München",
+   "url": "https://www.awm-muenchen.de/abfall-entsorgen/muelltonnen/abfuhrkalender",
+   "titel": "Abfuhrkalender - AWM - Abfallwirtschaftsbetrieb München"
+  },
+  "b": {
+   "anbieter": "Stadt München",
+   "url": "https://stadt.muenchen.de/infos/baustellen-verkehr-muenchen.html",
+   "titel": "infos – Landeshauptstadt München"
+  }
+ },
+ "Wuppertal": {
+  "m": {
+   "anbieter": "AWG Wuppertal",
+   "url": "https://awg-wuppertal.de/privatkunden/abfallkalender.html",
+   "titel": "AWG Abfallwirtschaftsgesellschaft mbH Wuppertal - Abfallkalender"
+  }
+ },
+ "Karlsruhe": {
+  "m": {
+   "anbieter": "Stadt Karlsruhe",
+   "url": "https://web6.karlsruhe.de/service/abfall/akal/akal.php",
+   "titel": "Karlsruhe: Entsorgungstermine"
+  }
+ },
+ "Darmstadt": {
+  "m": {
+   "anbieter": "EAD Darmstadt",
+   "url": "https://ead.darmstadt.de/",
+   "titel": "EAD. Wir sorgen für morgen."
+  }
+ },
+ "Bremen": {
+  "b": {
+   "anbieter": "Verkehrsmanagement Bremen",
+   "url": "https://vmz.bremen.de/baustellen",
+   "titel": "Baustellen Aktuell &#124; VMZ Bremen"
+  },
+  "m": {
+   "anbieter": "Die Bremer Stadtreinigung",
+   "url": "https://www.die-bremer-stadtreinigung.de/",
+   "titel": "Startseite – Die Bremer Stadtreinigung"
+  }
+ },
+ "Essen": {
+  "m": {
+   "anbieter": "Entsorgungsbetriebe Essen",
+   "url": "https://www.ebe-essen.de/abfuhrkalender/",
+   "titel": "Abfuhrkalender und EBE-App - Entsorgungsbetriebe Essen"
+  }
+ },
+ "Leipzig": {
+  "m": {
+   "anbieter": "Stadtreinigung Leipzig",
+   "url": "https://stadtreinigung-leipzig.de/",
+   "titel": "Startseite • Stadtreinigung Leipzig"
+  }
+ },
+ "Frankfurt am Main": {
+  "v": {
+   "anbieter": "Tourismus Frankfurt",
+   "url": "https://www.visitfrankfurt.travel/",
+   "titel": "#visitfrankfurt | Willkommen in Frankfurt am Main!"
+  },
+  "b": {
+   "anbieter": "Mainziel, Stadt Frankfurt",
+   "url": "https://www.mainziel.de/",
+   "titel": "Start"
+  },
+  "m": {
+   "anbieter": "FES Frankfurt",
+   "url": "https://www.fes-frankfurt.de/services/abfallkalender",
+   "titel": "FrankfurtPlus"
+  }
+ },
+ "Düsseldorf": {
+  "v": {
+   "anbieter": "Düsseldorf Tourismus",
+   "url": "https://www.duesseldorf-tourismus.de/veranstaltungen",
+   "titel": "Veranstaltungen in Düsseldorf - die Top Events"
+  },
+  "b": {
+   "anbieter": "Stadt Düsseldorf",
+   "url": "https://www.duesseldorf.de/verkehrsmanagement",
+   "titel": "Verkehrsmanagement - Landeshauptstadt Düsseldorf"
+  }
+ },
+ "Hannover": {
+  "m": {
+   "anbieter": "aha",
+   "url": "https://www.aha-region.de/abholtermine/abfuhrkalender",
+   "titel": "aha Zweckverband Abfallwirtschaft Region Hannover: Abfuhrkalender"
+  }
+ },
+ "Chemnitz": {
+  "m": {
+   "anbieter": "ASR Chemnitz",
+   "url": "https://www.asr-chemnitz.de/kundenportal/entsorgungskalender/",
+   "titel": "Entsorgungskalender - Abfallentsorgungs - und Stadtreinigungsbetrieb d"
+  }
+ },
+ "Duisburg": {
+  "m": {
+   "anbieter": "Wirtschaftsbetriebe Duisburg",
+   "url": "https://www.wb-duisburg.de/",
+   "titel": "Startseite"
+  }
+ },
+ "Leverkusen": {
+  "m": {
+   "anbieter": "AVEA",
+   "url": "https://www.avea.de/",
+   "titel": "Ihr kommunaler Partner | AVEA"
+  }
+ },
+ "Rostock": {
+  "m": {
+   "anbieter": "Stadtentsorgung Rostock",
+   "url": "https://www.stadtentsorgung-rostock.de/",
+   "titel": "Stadtentsorgung Rostock  : Stadtentsorgung Rostock GmbH"
+  }
+ },
+ "Wiesbaden": {
+  "m": {
+   "anbieter": "ELW Wiesbaden",
+   "url": "https://www.elw.de/",
+   "titel": "Startseite: ELW"
+  }
+ },
+ "Bonn": {
+  "m": {
+   "anbieter": "bonnorange",
+   "url": "https://www.bonnorange.de/",
+   "titel": "bonnorange: Abfallwirtschaft &amp; Straßenreinigung Bonn"
+  }
+ },
+ "Solingen": {
+  "m": {
+   "anbieter": "Technische Betriebe Solingen",
+   "url": "https://www.solingen.de/"
+  }
+ },
+ "Bochum": {
+  "m": {
+   "anbieter": "USB Bochum",
+   "url": "https://www.usb-bochum.de/",
+   "titel": "Home - USB Bochum GmbH"
+  },
+  "v": {
+   "anbieter": "Bochum Tourismus",
+   "url": "https://www.bochum-tourismus.de/",
+   "titel": "Bochum Tourismus"
+  }
+ },
+ "Kiel": {
+  "m": {
+   "anbieter": "ABK Kiel",
+   "url": "https://www.abki.de/",
+   "titel": "Startseite - Abfallwirtschaftsbetrieb Kiel | ABK"
+  }
+ },
+ "Halle (Saale)": {
+  "m": {
+   "anbieter": "Hallesche Wasser und Stadtwirtschaft",
+   "url": "https://hws-halle.de/",
+   "titel": "Produkte &amp; Dienstleistungen | SWH. Hallesche Wasser und Stadtwirts"
+  }
+ }
+}

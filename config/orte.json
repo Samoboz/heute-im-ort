@@ -1,0 +1,188 @@
+{
+  "landesweit": {
+    "baustellen": {
+      "titel": "Baustellen auf Landes- und Bundesstraßen",
+      "anbieter": "Verkehr.NRW",
+      "url": "https://www.verkehr.nrw/"
+    }
+  },
+  "orte": [
+    {
+      "id": "moers",
+      "name": "Moers",
+      "kreis": "Kreis Wesel",
+      "lat": 51.4516,
+      "lon": 6.6408,
+      "umkreisKm": 15,
+      "autobahnen": ["A57", "A40", "A42", "A3", "A59"],
+      "bereiche": {
+        "muell": {
+          "uebernahme": "nicht-frei",
+          "daten": [],
+          "links": [{ "titel": "Abfallkalender für Moers", "anbieter": "ENNI", "url": "https://abfallkalender.enni.de/" }],
+          "hinweis": "ENNI erlaubt es nicht, die Termine ohne Zustimmung zu übernehmen. Deshalb steht hier nur der Link."
+        },
+        "baustellen": {
+          "uebernahme": "teilweise",
+          "daten": ["autobahn"],
+          "links": [{ "titel": "Baustellen im Stadtgebiet", "anbieter": "ENNI", "url": "https://www.enni.de/services/baustelleninformation/" }],
+          "hinweis": "Autobahnen zeigen wir direkt. Die Baustellen in der Stadt veröffentlicht ENNI, sie sind nicht zur Übernahme freigegeben."
+        },
+        "veranstaltungen": {
+          "uebernahme": "frei",
+          "daten": ["moers-veranstaltungen"],
+          "links": [{ "titel": "Alle Veranstaltungen", "anbieter": "Stadt Moers", "url": "https://www.moers.de/veranstaltungen/veranstaltungen-nach-datum" }],
+          "hinweis": null
+        }
+      }
+    },
+    {
+      "id": "wesel",
+      "name": "Wesel",
+      "kreis": "Kreis Wesel",
+      "lat": 51.6586,
+      "lon": 6.6177,
+      "umkreisKm": 15,
+      "autobahnen": ["A3", "A57"],
+      "bereiche": {
+        "muell": {
+          "uebernahme": "nicht-frei",
+          "daten": [],
+          "links": [{ "titel": "Abfuhrtermine für Wesel", "anbieter": "ASG Wesel", "url": "https://www.asg-wesel.de/Abfallkalender_55623.html" }],
+          "hinweis": "Der ASG hat die Termine nicht zur Übernahme freigegeben. Deshalb steht hier nur der Link."
+        },
+        "baustellen": {
+          "uebernahme": "frei",
+          "daten": ["wesel-baustellen", "autobahn"],
+          "links": [{ "titel": "Baustellen auf dem Stadtplan", "anbieter": "Stadt Wesel", "url": "https://geoportal.wesel.de/project/verkehr" }],
+          "hinweis": null
+        },
+        "veranstaltungen": {
+          "uebernahme": "nicht-frei",
+          "daten": [],
+          "links": [{ "titel": "Veranstaltungskalender für Wesel", "anbieter": "WeselMarketing", "url": "https://www.wesel-tourismus.de/veranstaltungskalender" }],
+          "hinweis": "Die Texte im Kalender sind urheberrechtlich geschützt. Deshalb steht hier nur der Link."
+        }
+      }
+    },
+    {
+      "id": "kamp-lintfort",
+      "name": "Kamp-Lintfort",
+      "kreis": "Kreis Wesel",
+      "lat": 51.5,
+      "lon": 6.5458,
+      "umkreisKm": 15,
+      "autobahnen": ["A57", "A42", "A40"],
+      "bereiche": {
+        "muell": {
+          "uebernahme": "nicht-frei",
+          "daten": [],
+          "links": [{ "titel": "Abfuhrtermine für Kamp-Lintfort", "anbieter": "Stadt Kamp-Lintfort", "url": "https://www.kamp-lintfort.de/service-rathaus/online-service/abfallservice/abfuhrtermine" }],
+          "hinweis": "Die Stadt erlaubt es nicht, die Termine ohne Zustimmung zu übernehmen. Deshalb steht hier nur der Link."
+        },
+        "baustellen": {
+          "uebernahme": "teilweise",
+          "daten": ["autobahn"],
+          "links": [{ "titel": "Baustellen im Stadtgebiet", "anbieter": "Stadt Kamp-Lintfort", "url": "https://www.kamp-lintfort.de/service-rathaus/online-service/baustellen" }],
+          "hinweis": "Autobahnen zeigen wir direkt. Die Baustellen in der Stadt sind nicht zur Übernahme freigegeben."
+        },
+        "veranstaltungen": {
+          "uebernahme": "nicht-frei",
+          "daten": [],
+          "links": [{ "titel": "Veranstaltungen in Kamp-Lintfort", "anbieter": "Stadt Kamp-Lintfort", "url": "https://www.kamp-lintfort.de/freizeit-tourismus/veranstaltungen" }],
+          "hinweis": "Die Stadt erlaubt es nicht, den Kalender ohne Zustimmung zu übernehmen. Deshalb steht hier nur der Link."
+        }
+      }
+    },
+    {
+      "id": "krefeld",
+      "name": "Krefeld",
+      "kreis": "Kreisfreie Stadt",
+      "lat": 51.3339,
+      "lon": 6.5623,
+      "umkreisKm": 15,
+      "autobahnen": ["A57", "A44", "A40"],
+      "bereiche": {
+        "muell": {
+          "uebernahme": "nicht-frei",
+          "daten": [],
+          "links": [{ "titel": "Abfuhrkalender für Krefeld", "anbieter": "GSAK", "url": "https://www.gsak.de/de/services-fuer-krefeld/abfuhrkalender" }],
+          "hinweis": "Die GSAK erlaubt es nicht, die Termine ohne schriftliche Zustimmung zu übernehmen. Deshalb steht hier nur der Link."
+        },
+        "baustellen": {
+          "uebernahme": "teilweise",
+          "daten": ["autobahn"],
+          "links": [
+            { "titel": "Straßenbaustellen in Krefeld", "anbieter": "Kommunalbetrieb Krefeld", "url": "https://www.kbk-krefeld.de/baustellen" },
+            { "titel": "Weitere Baustellen, auch Leitungen und Bahn", "anbieter": "Stadt Krefeld", "url": "https://service.krefeld.de/baustellen" }
+          ],
+          "hinweis": "Autobahnen zeigen wir direkt. Die Baustellen in der Stadt sind nicht zur Übernahme freigegeben."
+        },
+        "veranstaltungen": {
+          "uebernahme": "quelle-defekt",
+          "daten": [],
+          "links": [{ "titel": "Veranstaltungskalender für Krefeld", "anbieter": "Stadt Krefeld", "url": "https://www.krefeld.de/events" }],
+          "hinweis": "Die Stadt hat ihren Kalender freigegeben, aber die Datenadresse funktioniert zurzeit nicht. Bis dahin steht hier nur der Link."
+        }
+      }
+    },
+    {
+      "id": "kleve",
+      "name": "Kleve",
+      "kreis": "Kreis Kleve",
+      "lat": 51.788,
+      "lon": 6.1387,
+      "umkreisKm": 15,
+      "autobahnen": ["A57", "A3"],
+      "bereiche": {
+        "muell": {
+          "uebernahme": "nicht-frei",
+          "daten": [],
+          "links": [{ "titel": "Abfallkalender für Kleve", "anbieter": "Umweltbetriebe Kleve", "url": "https://www.kleve.de/umweltbetriebe-usk/servicebereiche/abfallentsorgung-und-wertstoffe" }],
+          "hinweis": "Die Stadt erlaubt es nicht, die Termine ohne schriftliche Zustimmung zu übernehmen. Deshalb steht hier nur der Link."
+        },
+        "baustellen": {
+          "uebernahme": "teilweise",
+          "daten": ["autobahn"],
+          "links": [{ "titel": "Baustellen im Stadtgebiet", "anbieter": "Stadt Kleve", "url": "https://www.kleve.de/baustellen" }],
+          "hinweis": "Autobahnen zeigen wir direkt. Die Baustellen in der Stadt sind nicht zur Übernahme freigegeben."
+        },
+        "veranstaltungen": {
+          "uebernahme": "nicht-frei",
+          "daten": [],
+          "links": [{ "titel": "Veranstaltungen in Kleve", "anbieter": "Stadt Kleve", "url": "https://www.kleve.de/stadt-kleve/freizeit-und-kultur/veranstaltungen" }],
+          "hinweis": "Die Stadt erlaubt es nicht, den Kalender ohne schriftliche Zustimmung zu übernehmen. Deshalb steht hier nur der Link."
+        }
+      }
+    },
+    {
+      "id": "rheinberg",
+      "name": "Rheinberg",
+      "kreis": "Kreis Wesel",
+      "lat": 51.5467,
+      "lon": 6.6006,
+      "umkreisKm": 15,
+      "autobahnen": ["A57", "A42"],
+      "bereiche": {
+        "muell": {
+          "uebernahme": "nicht-frei",
+          "daten": [],
+          "links": [{ "titel": "Abfallkalender für Rheinberg", "anbieter": "Stadt Rheinberg", "url": "https://www.rheinberg.de/abfallservice" }],
+          "hinweis": "Die Stadt veröffentlicht die Termine nur als PDF und hat sie nicht zur Übernahme freigegeben."
+        },
+        "baustellen": {
+          "uebernahme": "teilweise",
+          "daten": ["autobahn"],
+          "links": [],
+          "hinweis": "Autobahnen zeigen wir direkt. Eine eigene Baustellenseite der Stadt haben wir nicht gefunden."
+        },
+        "veranstaltungen": {
+          "uebernahme": "nicht-frei",
+          "daten": [],
+          "links": [{ "titel": "Veranstaltungen in Rheinberg", "anbieter": "Stadt Rheinberg", "url": "https://www.rheinberg.de/veranstaltungen" }],
+          "hinweis": "Die Inhalte der Stadtseite sind urheberrechtlich geschützt. Deshalb steht hier nur der Link."
+        }
+      }
+    }
+  ]
+}

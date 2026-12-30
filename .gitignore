@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+speicher/
+bilder/
+entwuerfe/
+ANFRAGE-MAIL.md
+werkzeuge/.venv/
+werkzeuge/roh/*
+!werkzeuge/roh/kuratiert.json
+!werkzeuge/roh/webseiten.json
+!werkzeuge/roh/gesperrt.json
+!werkzeuge/roh/erlaubt.json
+!werkzeuge/roh/ganz.json
+!werkzeuge/roh/handbilder.json
+__pycache__/
