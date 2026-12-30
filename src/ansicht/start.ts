@@ -17,7 +17,7 @@ export function startseite(auswahl: Stadt[], r: Rahmen, jetzt: Date): string {
   return rahmen(
     "Heute im Ort",
     ANGEBOT,
-    `<main class="start"><section id="heute" class="held schrift-${himmel.bild.schrift}" style="${himmelStil(himmel)};background:${alsCss(himmel.bild.mitte)}">${himmelFlaeche(himmel)}<div class="ansage"><h1>Heute im Ort</h1><p>${ANGEBOT}</p><div class="ortswahl">${ORTSWAHL}<button type="button" class="standort">Meinen Standort nehmen</button></div></div>${tageslicht(himmel)}<nav class="silhouetten" aria-label="Beispiele">${reihe}</nav><canvas id="niederschlag" aria-hidden="true"></canvas></section></main><footer><div class="inhalt"><p class="wege"><a href="/staedte">Alle Orte</a><a href="/quellen">Quellen und Bilder</a></p></div></footer>`,
+    `<main class="start"><section id="heute" class="held schrift-${himmel.bild.schrift}" style="${himmelStil(himmel)};background:${alsCss(himmel.bild.mitte)}">${himmelFlaeche(himmel)}<div class="ansage"><h1>Heute im Ort</h1><p>${ANGEBOT}</p><div class="ortswahl">${ORTSWAHL}<button type="button" class="standort">Meinen Standort nehmen</button></div></div>${tageslicht(himmel)}<nav class="silhouetten" aria-label="Beispiele">${reihe}</nav><canvas id="niederschlag" aria-hidden="true"></canvas></section></main><footer><div class="inhalt"><p class="wege"><a href="/staedte">Alle Orte</a><a href="/quellen">Quellen und Bilder</a><a href="https://github.com/Samoboz/heute-im-ort" rel="noopener">Quellcode</a></p></div></footer>`,
     r,
   );
 }

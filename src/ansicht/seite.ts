@@ -74,6 +74,6 @@ export function stadtseite(stadt: Stadt, lage: Lage, r: Rahmen, jetzt: Date, him
   const bereiche = teilnamen(r).flatMap((name) => [teil(name, stadt, lage, r, jetzt, himmelszeit), ...(name === "offen" && !r.mitAbfahrten ? [abfahrtenPlatzhalter(stadt)] : [])]);
   const plan = stadt.bereiche.muell.daten.some((d) => STADTMUELL[d]) ? " data-abfuhrplan" : "";
   const inhalt = `<a class="sprung" href="#muell">Zum Inhalt springen</a><main data-stadt="${stadt.id}" data-offen="${offeneTeile(stadt, lage, r).join(" ")}"${plan}>${bereiche.join("\n")}</main>
-<footer><div class="inhalt"><p>Dein Ort und deine Tonnen bleiben in diesem Browser gespeichert. Keine Werbung, keine Auswertung.</p><p class="wege"><a href="/staedte">Alle Orte</a><a href="/quellen">Quellen und Bilder</a><a href="/quellen#nur-verlinkt">Warum manches nur verlinkt ist</a></p></div></footer>`;
+<footer><div class="inhalt"><p>Dein Ort und deine Tonnen bleiben in diesem Browser gespeichert. Keine Werbung, keine Auswertung.</p><p class="wege"><a href="/staedte">Alle Orte</a><a href="/quellen">Quellen und Bilder</a><a href="https://github.com/Samoboz/heute-im-ort" rel="noopener">Quellcode</a><a href="/quellen#nur-verlinkt">Warum manches nur verlinkt ist</a></p></div></footer>`;
   return rahmen(`${stadt.name} heute`, `Müllabfuhr, Wetter, Öffnungszeiten, Baustellen und Veranstaltungen in ${stadt.name}, auf einen Blick.`, inhalt, r, vorab);
 }

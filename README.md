@@ -93,3 +93,9 @@ Der gewählte Ort, die eingetragenen Tonnen, eine eingelesene Kalenderdatei, der
 Hole dir von Moers und Wesel eine kurze Bestätigung der Lizenz. Dazu brauchst du ein Impressum und eine Datenschutzerklärung.
 
 Die Teile unter ODbL (Öffnungszeiten, Feiertage) dürfen weitergegeben werden, müssen aber unter derselben Lizenz bleiben.
+
+## Lizenz
+
+Der Programmcode steht unter der [GNU AGPL 3.0](LICENSE). Wer eine veränderte Fassung online anbietet, muss auch deren Quellcode offenlegen.
+
+Die Daten in `daten/`, die gespeicherten Antworten in `tests/antworten/` und die Bilder in `web/bilder/` gehören nicht dazu. Für sie gelten die Lizenzen der jeweiligen Quelle, siehe [QUELLEN.md](QUELLEN.md). Die Öffnungszeiten stammen von © OpenStreetMap-Mitwirkenden und stehen unter der ODbL.
